@@ -46,9 +46,9 @@ Power BI, Excel & Adobe Acrobat
 
 ## Installation & Usage
 
-1 Down load repository "Sales Review"
-2 Open file 'Sales Review.pbix' in Power BI
-3 You will probably need to update the source files locations. This can be done by
+* 1 Down load repository "Sales Review"
+* 2 Open file 'Sales Review.pbix' in Power BI
+* 3 You will probably need to update the source files locations. This can be done by
     Select "Transform Data" on the "Home" ribbon.
     Followed by "Data source Settings" on the "Home" ribbon in the Transform application.
     In the "Data source settings” window there is a list of 6 files. for each one in turn:
@@ -56,7 +56,7 @@ Power BI, Excel & Adobe Acrobat
         Manually change the path of the file to match the location it is stored on your machine.
     Close the "Data source Settings" window & the select "Close & Apply".
     You may need to wait a few minutes while it updates in the background.
-4 Save the changes before you start to explore the data.
+* 4 Save the changes before you start to explore the data.
 
 
 ## Analysis & Visualizations 
