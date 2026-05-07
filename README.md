@@ -20,21 +20,21 @@ Where are the sales being made?
 
 ## Dataset
 Datasets used: an assortment of tables from ITonlinelearning.
-    - Coupons                         Columns: 2      Rows: 4
-    - Customers                       Columns: 7      Rows: 263
-    - Monthly Sales Targets           Columns: 16     Rows: 1
-    - Pivoted Monthly Sales Targets   Columns: 2      Rows: 16 (made from "Monthly Sales Targets" table)
-    - Products                        Columns: 6      Rows: 16
-    - Returns                         Columns: 7      Rows: 13
-    - Sales                           Columns: 16     Rows: 262
+- Coupons                         Columns: 2      Rows: 4
+- Customers                       Columns: 7      Rows: 263
+- Monthly Sales Targets           Columns: 16     Rows: 1
+- Pivoted Monthly Sales Targets   Columns: 2      Rows: 16 (made from "Monthly Sales Targets" table)
+- Products                        Columns: 6      Rows: 16
+- Returns                         Columns: 7      Rows: 13
+- Sales                           Columns: 16     Rows: 262
 
 Description of tables
-    - Coupons: Discount codes & matching percentage of the discount
-    - Customers: Customer identities & a customer rating score in the range of 0-5
-    - Pivoted Monthly Sales Targets: List of Product codes and monthly sales target for that product
-    - Products: List of products, their category & sub-Category, Production cost, and Selling price.
-    - Returns: Information on products returned by a customer, from what order, the item, and when
-    - Sales: Table of products sold as part of an order, the customer ID & delivery details, a Rating (null, 1-5), quantity sold & price
+- Coupons: Discount codes & matching percentage of the discount
+- Customers: Customer identities & a customer rating score in the range of 0-5
+- Pivoted Monthly Sales Targets: List of Product codes and monthly sales target for that product
+- Products: List of products, their category & sub-Category, Production cost, and Selling price.
+- Returns: Information on products returned by a customer, from what order, the item, and when
+- Sales: Table of products sold as part of an order, the customer ID & delivery details, a Rating (null, 1-5), quantity sold & price
 
 ---
 
